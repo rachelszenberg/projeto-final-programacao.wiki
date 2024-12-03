@@ -1,1 +1,9 @@
 # Introdução
+Este relatório documenta o desenvolvimento do sistema Avalia Simples, realizado no âmbito da disciplina de Projeto Final de Programação. O Avalia Simples foi projetado com o objetivo de analisar documentos e identificar aqueles com melhor clareza e compreensão para os usuários. O sistema é composto por duas partes principais: uma voltada para os usuários, onde são respondidas perguntas sobre seu perfil e a compreensão do documento; e outra para os avaliadores, que atribuem notas às respostas fornecidas. Esse processo visa fornecer insumos para auxiliar redatores de textos jurídicos na adoção de uma linguagem simples, para que o texto seja acessível e de fácil entendimento para o leitor, promovendo uma comunicação mais eficaz.
+
+# Descrição e Objetivos gerais do Sistema
+A adoção de uma linguagem simples em documentos jurídicos e administrativos é uma prática cada vez mais valorizada, pois permite aumentar o entendimento dos leitores sobre conteúdos técnicos e especializados. Contudo, a avaliação de documentos para verificar se estão em linguagem simples ainda carece de ferramentas que tornem esse processo mais fácil e eficaz para avaliadores.
+
+Pensando nisso, o sistema "Avalia Simples" foi desenvolvido para auxiliar na avaliação de documentos, verificando a compreensão do leitor. Consiste em uma ferramenta de avaliação de documentos voltada para a análise qualitativa e quantitativa de questionários. Sua principal função é permitir o gerenciamento completo de questionários associados a documentos em PDF e a avaliação detalhada das respostas fornecidas pelos usuários. 
+
+O sistema permite a criação, organização e avaliação de questionários por meio de:
