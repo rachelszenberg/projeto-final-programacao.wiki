@@ -55,3 +55,9 @@ Considerando o contexto de avaliação de documentos para verificação da lingu
 - [RNF4] O sistema deve ser facilmente extensível e de fácil manutenção, para que novos tipos de filtros e critérios de avaliação possam ser incorporados conforme necessário;
 - [RNF5] O sistema deve seguir as melhores práticas de UX/UI para proporcionar uma interface intuitiva, facilitando o uso tanto para respondentes quanto para avaliadores;
 - [RNF6] O sistema deve ser desenvolvido de forma modular, para que componentes possam ser atualizados ou substituídos sem impacto negativo na funcionalidade geral.
+
+# Manual de Utilização para Usuários Contemplados
+## Pesquisadores/Redatores/Partes interessadas na avaliação de Documentos - Registro de questionários
+
+<img src="(https://github.com/rachelszenberg/projeto-final-programacao/blob/master/public/images/avaliar-1.png)" alt="Todas opções fechadas" width="50%" />
+![Todas opções fechadas](https://github.com/rachelszenberg/projeto-final-programacao/blob/master/public/images/avaliar-1.png)
