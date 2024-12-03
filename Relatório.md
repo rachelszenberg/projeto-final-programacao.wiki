@@ -47,3 +47,11 @@ Considerando o contexto de avaliação de documentos para verificação da lingu
 - [RF10] O sistema deve possibilitar o envio de uma avaliação final para um questionário (apenas se todas as respostas tiverem sido avaliadas e o questionário estiver fechado);
 - [RF11] O sistema deve incluir filtros por status e busca pelo nome do questionário na tabela de avaliações e notas;
 - [RF12] O sistema deve exibir gráficos com filtros baseados em características do perfil dos usuários para análise dos resultados de avaliação.
+
+## Requisitos não-funcionais
+- [RNF1] O sistema deve garantir a integridade dos dados, especialmente das respostas e avaliações dos usuários;
+- [RNF2] O sistema deve ser garantir que a navegação entre questionários e PDFs ocorra sem atrasos significativos;
+- [RNF3] O sistema deve ser escalável, permitindo a adição de novos questionários, perguntas e PDFs sem afetar o desempenho;
+- [RNF4] O sistema deve ser facilmente extensível e de fácil manutenção, para que novos tipos de filtros e critérios de avaliação possam ser incorporados conforme necessário;
+- [RNF5] O sistema deve seguir as melhores práticas de UX/UI para proporcionar uma interface intuitiva, facilitando o uso tanto para respondentes quanto para avaliadores;
+- [RNF6] O sistema deve ser desenvolvido de forma modular, para que componentes possam ser atualizados ou substituídos sem impacto negativo na funcionalidade geral.
