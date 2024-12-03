@@ -57,7 +57,46 @@ Considerando o contexto de avaliação de documentos para verificação da lingu
 - [RNF6] O sistema deve ser desenvolvido de forma modular, para que componentes possam ser atualizados ou substituídos sem impacto negativo na funcionalidade geral.
 
 # Manual de Utilização para Usuários Contemplados
-## Pesquisadores/Redatores/Partes interessadas na avaliação de Documentos - Registro de questionários
+Este manual foi elaborado para auxiliar os diferentes tipos de usuários do sistema Avalia Simples, descrevendo as funcionalidades disponíveis e o fluxo de utilização para cada perfil de usuário. Ele está organizado em tópicos que abordam cada funcionalidade, fornecendo orientações para que o usuário possa explorar todas as capacidades do sistema de forma eficiente e intuitiva.
 
-<img src="(https://github.com/rachelszenberg/projeto-final-programacao/blob/master/public/images/avaliar-1.png)" alt="Todas opções fechadas" width="50%" />
-![Todas opções fechadas](https://github.com/rachelszenberg/projeto-final-programacao/blob/master/public/images/avaliar-1.png)
+Todos os registros dessa seção que mencionam o banco de dados serão detalhado em na Seção 5. Ela mostrará como os dados são organizados e utilizados no sistema.
+
+## Pesquisadores/Redatores/Partes interessadas na avaliação de Documentos - Registro de questionários
+O sistema permite que você registre os elementos necessários para configurar e administrar os questionários, garantindo que estejam prontos para coleta e avaliação de dados. Ainda não há uma interface visual para este registro, sendo necessário utilizar o banco de dados do sistema, que é o _firebase_. 
+1.  Perguntas sobre o perfil do usuário (utilizadas para coletar características dos respondentes para verificar os resultados posteriormente). Cada pergunta de perfil deve conter um identificador único, o título breve da pergunta, o completo da pergunta, um nome para filtro (que será utilizado para aplicar filtros nos gráficos) e lista de respostas possíveis (opcional; pode ser vazia ou conter várias opções - depende como o usuário preferir);
+2. Perguntas que serão utilizadas nos questionários. Cada pergunta deve conter um identificador único e o texto da pergunta;
+3. PDFs dos documentos que serão avaliados nos questionários. Cada PDF deve conter um identificador único e o link para o documento previamente cadastrado no banco de dados;  
+4. Os questionários que serão vistos pelos usuários. Cada questionário deve conter seu título ou breve descrição, valor _booleano_ indicando se o questionário está aberto para respostas, lista contendo os identificadores de 2 a n PDFs cadastrados na tabela de PDFs, lista contendo os identificadores de 2 a n perguntas cadastradas na tabela de perguntas.
+
+## Público Alvo - Resposta aos Questionários
+Ao acessar o sistema, você visualizará a tela (Figura 1a) com algumas perguntas sobre o seu perfil. Para responder, basta clicar no dropdown de cada uma delas (Figura 1b) e clicar na opção que tenha a resposta.
+
+Algumas perguntas tem respostas que podem exigir um detalhe maior, o que fará com que apareça mais alguma pergunta específica sobre a resposta (Figura 1c). Ao responder todas as perguntas, o botão de ‘Responder questionário’ é habilitado (Figura 1d) direcionando você para o fluxo de resposta dos questionários (Figura 2).
+![Figura1](https://github.com/rachelszenberg/projeto-final-programacao/blob/master/public/images/Figura1.png)
+
+Após responder o seu perfil, o sistema apresentará a página de resposta aos questionários, na qual irá aparecer um questionário aberto por vez (Figura 2a). Nela são exibidas informações sobre o questionário cadastrado:
+* metade esquerda da tela: um PDF aleatório da lista de PDFs associados (para todos os questionários a serem respondidos, sempre terá um - e apenas um - com a linguagem complexa)
+* metade direita da tela, um bloco com:
+  * cabeçalho do questionário, com o número do questionário que está sendo respondido / o número total de questionários a serem respondidos, o seu título e uma barra de progresso total das respostas;
+  * perguntas com um campo de inserir as respostas;
+  * botão/botões de fluxo do questionário
+
+Todas as perguntas devem ser respondidas e o sistema tem prevenção ao erro indicando os campos que não forem respondidos (Figura 2b). Ao responder todas as perguntas do questionário que está sendo exibido, o botão de Próximo é habilitado e a barra de progresso avança (Figura 2c). AO clicar no botão de Próximo, o usuário é encaminhado ao questionário aberto seguinte.
+
+Em todos os questionários (diferentes do primeiro), é possível voltar ao anterior a qualquer momento e as respostas são salvas, caso o usuário deseje fazer alguma alteração, ou verificar as respostas dadas. Para fazer isso, você clica no botão de Voltar no bloco da direita (Figura 2d).
+
+Ao seguir o fluxo, no último questionário, o botão de salvar é substituído pelo botão de enviar (Figura 2e). Ao clicar neste botão, é aberto o modal da Figura 2f que mostra uma mensagem perguntando se o você confirma o envio. Se clicar em Sim, o questionário é enviado e, se clicar em Não, o modal apenas fecha. Se você confirmar o envio, uma tela de obrigado é exibida e você pode responder novamente aos questionários sem precisar responder o seu perfil de novo (Figura 2g).
+
+Caso não tenha nenhum questionário aberto quando você abrir o sistema, você será automaticamente direcionado para a tela que explica isso (Figura 2h), sem nem precisar responder ao seu perfil.
+
+![Figura2](https://github.com/rachelszenberg/projeto-final-programacao/blob/master/public/images/Figura2.png)
+
+## Avaliadores - Avaliação às Respostas
+A qualquer momento você pode ir para o fluxo de avaliação dos questionários, que mostra inicialmente uma tabela com o nome de cada questionário, o status se esta fechado ou em andamento (que vem do booleano aberto), a quantidade de respostas dadas e se ele já foi avaliado, salvo ou nem avaliado nem salvo por você (Figura 3a). É importante destacar que essa parte é única para cada avaliador, que terá o seu usuário único e seu progresso de avaliação será individual (Figura 3b). Essa tabela pode ser filtrada pelo nome do questionário (Figura 3c) ou pelo status (Figura 3d e 3e).
+
+Ao clicar na linha referente ao questionário que deseja avaliar, você será direcionado para a tela de avaliação das respostas (Figura 3f). Nela são exibidas informações sobre o questionário cadastrado:
+* metade esquerda da tela: todos os PDFs daquele questionário, podendo alternar entre eles pelas setas no topo esquerdo e direito do bloco;
+* metade direita da tela, um bloco com:
+  * cabeçalho do questionário com seu título e um texto se estiver aberto para respostas aindicando que não pode ser salvo;
+  * todas as perguntas cadastradas e, para cada pergunta, todas as respostas dadas, independente do pdf que a pessoa visualizou para responder;
+  * botão/botões de salvar ou enviar avaliação
