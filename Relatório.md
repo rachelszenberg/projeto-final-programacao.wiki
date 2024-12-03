@@ -35,8 +35,8 @@ Como o sistema encontra-se na versão inicial, possui algumas ressalvas, como: a
 Considerando o contexto de avaliação de documentos para verificação da linguagem simples e os objetivos do Avalia Simples, foram definidos os requisitos necessários para o desenvolvimento do software. Nesta seção, são apresentados os requisitos funcionais e não-funcionais do sistema.
 
 ## Requisitos funcionais
-[RF1] O sistema deve permitir o cadastro de perguntas de perfil do usuário com atributos específicos (título, nome para filtro e opções de resposta);
-[RF2]O sistema deve permitir o cadastro de questionários, incluindo nome, lista de PDFs com URLs, lista de perguntas e status de abertura/fechamento;
+- [RF1] O sistema deve permitir o cadastro de perguntas de perfil do usuário com atributos específicos (título, nome para filtro e opções de resposta);
+- [RF2]O sistema deve permitir o cadastro de questionários, incluindo nome, lista de PDFs com URLs, lista de perguntas e status de abertura/fechamento;
 [RF3] O sistema deve permitir que usuários respondam a perguntas de perfil e a questionários abertos, exibindo um PDF aleatório para cada resposta;
 [RF4] O sistema deve possibilitar que o usuário navegue entre diferentes questionários ao responder;
 [RF5] O sistema deve registrar as respostas dos usuários e associá-las ao questionário, PDF visualizado e usuário correspondente;
