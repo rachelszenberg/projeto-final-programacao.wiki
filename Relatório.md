@@ -37,13 +37,13 @@ Considerando o contexto de avaliação de documentos para verificação da lingu
 ## Requisitos funcionais
 - [RF1] O sistema deve permitir o cadastro de perguntas de perfil do usuário com atributos específicos (título, nome para filtro e opções de resposta);
 - [RF2]O sistema deve permitir o cadastro de questionários, incluindo nome, lista de PDFs com URLs, lista de perguntas e status de abertura/fechamento;
-[RF3] O sistema deve permitir que usuários respondam a perguntas de perfil e a questionários abertos, exibindo um PDF aleatório para cada resposta;
-[RF4] O sistema deve possibilitar que o usuário navegue entre diferentes questionários ao responder;
-[RF5] O sistema deve registrar as respostas dos usuários e associá-las ao questionário, PDF visualizado e usuário correspondente;
-[RF6] O sistema deve permitir que o avaliador visualize uma tabela de questionários com o nome, status (em andamento ou fechado), quantidade de respostas e status de avaliação (avaliado, salvo, ou não avaliado);
-[RF7] O sistema deve permitir que o avaliador visualize, para cada questionário, todos os PDFs, todas as perguntas, de todas as respostas (agrupadas por pergunta, independente do PDF visualizado);
-[RF8] O sistema deve permitir que o avaliador atribua notas de 1 a 5 para cada resposta, utilizando uma interface de avaliação com estrelas clicáveis;
-[RF9] O sistema deve permitir que o avaliador salve as avaliações parciais, podendo retomá-las posteriormente;
-[RF10] O sistema deve possibilitar o envio de uma avaliação final para um questionário (apenas se todas as respostas tiverem sido avaliadas e o questionário estiver fechado);
-[RF11] O sistema deve incluir filtros por status e busca pelo nome do questionário na tabela de avaliações e notas;
-[RF12] O sistema deve exibir gráficos com filtros baseados em características do perfil dos usuários para análise dos resultados de avaliação.
+- [RF3] O sistema deve permitir que usuários respondam a perguntas de perfil e a questionários abertos, exibindo um PDF aleatório para cada resposta;
+- [RF4] O sistema deve possibilitar que o usuário navegue entre diferentes questionários ao responder;
+- [RF5] O sistema deve registrar as respostas dos usuários e associá-las ao questionário, PDF visualizado e usuário correspondente;
+- [RF6] O sistema deve permitir que o avaliador visualize uma tabela de questionários com o nome, status (em andamento ou fechado), quantidade de respostas e status de avaliação (avaliado, salvo, ou não avaliado);
+- [RF7] O sistema deve permitir que o avaliador visualize, para cada questionário, todos os PDFs, todas as perguntas, de todas as respostas (agrupadas por pergunta, independente do PDF visualizado);
+- [RF8] O sistema deve permitir que o avaliador atribua notas de 1 a 5 para cada resposta, utilizando uma interface de avaliação com estrelas clicáveis;
+- [RF9] O sistema deve permitir que o avaliador salve as avaliações parciais, podendo retomá-las posteriormente;
+- [RF10] O sistema deve possibilitar o envio de uma avaliação final para um questionário (apenas se todas as respostas tiverem sido avaliadas e o questionário estiver fechado);
+- [RF11] O sistema deve incluir filtros por status e busca pelo nome do questionário na tabela de avaliações e notas;
+- [RF12] O sistema deve exibir gráficos com filtros baseados em características do perfil dos usuários para análise dos resultados de avaliação.
