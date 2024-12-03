@@ -24,3 +24,11 @@ O sistema permite a criação, organização e avaliação de questionários por
 4. Análise e Controle:
     - O sistema inclui gráficos de avaliação com filtros baseados nas características de perfil dos usuários, permitindo uma análise mais detalhada e segmentada.
     - Com esses filtros, é possível explorar padrões de compreensão e acessibilidade que variam conforme o perfil do respondente, auxiliando na adaptação dos documentos para uma linguagem mais inclusiva.
+
+O sistema foi projetado para atender redatores de documentos, pesquisadores e avaliadores que lidam com coleta de feedback e validação de conteúdo em contextos como estudos de usabilidade, pesquisas de satisfação ou validação de materiais informativos. 
+
+O Avalia Simples é uma ferramenta utilitária em fase de desenvolvimento com funcionalidades concluídas para o cadastro, resposta e avaliação de questionários. O sistema é uma prova de conceito parcial com funcionalidades essenciais implementadas, mas pode estar sujeito a ajustes e aprimoramentos futuros conforme feedback dos usuários.
+
+Como o sistema encontra-se na versão inicial, possui algumas ressalvas, como: atualmente não está responsivo, sendo possível utilizá-lo apenas no computador; como ainda não tem uma interface de login, qualquer usuário pode acessar a área do avaliador; e para o cadastro de questionários e perguntas do perfil do usuário não tem interface, sendo necessário mexer direto no banco.
+
+# Especificação de requisitos do Sistema
