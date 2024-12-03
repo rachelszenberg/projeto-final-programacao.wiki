@@ -7,3 +7,20 @@ A adoção de uma linguagem simples em documentos jurídicos e administrativos �
 Pensando nisso, o sistema "Avalia Simples" foi desenvolvido para auxiliar na avaliação de documentos, verificando a compreensão do leitor. Consiste em uma ferramenta de avaliação de documentos voltada para a análise qualitativa e quantitativa de questionários. Sua principal função é permitir o gerenciamento completo de questionários associados a documentos em PDF e a avaliação detalhada das respostas fornecidas pelos usuários. 
 
 O sistema permite a criação, organização e avaliação de questionários por meio de:
+
+1. Cadastro de Conteúdo e Estrutura:
+    - Permite o cadastro de perguntas sobre o perfil do usuário. (ainda sem interface)
+    - Criação de questionários com listas de PDFs e perguntas associados, nome e controle de abertura/fechamento de  para respostas. (ainda sem interface)
+
+2. Navegação e Respostas dos Usuários:
+    - Usuários podem responder questionários abertos e navegar entre diferentes questionários, acessando um PDF aleatório associado a cada um.
+    - As respostas ficam organizadas por perfil do usuário, permitindo uma análise segmentada.
+
+3. Avaliação:
+    - Avaliadores acessam uma tabela com o nome de cada questionário, status (fechado ou em andamento), quantidade de respostas e informações sobre a avaliação.
+    - A possibilidade de busca por nome do questionário e filtros por status facilita a gestão dos questionários e acompanhamento do progresso de avaliação.
+    - Função de pontuação de respostas, onde o avaliador pode atribuir notas de 1 a 5 estrelas podendo salvar para continuar o depois ou enviar uma avaliação final quando o questionário estiver fechado.
+
+4. Análise e Controle:
+    - O sistema inclui gráficos de avaliação com filtros baseados nas características de perfil dos usuários, permitindo uma análise mais detalhada e segmentada.
+    - Com esses filtros, é possível explorar padrões de compreensão e acessibilidade que variam conforme o perfil do respondente, auxiliando na adaptação dos documentos para uma linguagem mais inclusiva.
