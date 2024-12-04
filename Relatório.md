@@ -140,3 +140,29 @@ O diagrama de classes da Figura 5 destaca as tabelas do sistema:
 * Para a visualização de métricas, o sistema permite calcular e exibir as médias das notas para cada pergunta por PDF. Essas médias são apresentadas em gráficos interativos e podem ser filtradas por características dos usuários, determinadas a partir das respostas às perguntas de perfil.
 
 O _frontend_ foi desenvolvido em _ReactJS_, utilizando um _Design System_ para consistência visual, com o gerenciamento de estado realizado via _Redux_. No _backend_, o _Firebase_ organiza as coleções de dados refletidas no diagrama de classes, incluindo _Firestore_ para gerenciamento das tabelas de dados e _Firebase Storage_ para armazenar os PDFs associados aos questionários.
+
+# Visão de Projeto
+Nesta seção serão apresentados alguns cenários de uso do sistema Avalia Simples, tanto casos em que o usuário tem sucesso, descritos na subseção 6.1., quanto cenários em que ele encontra problemas, descritos na seção 6.2.
+
+## Cenários Positivos
+### Cenário Positivo 1
+Um autor que está escrevendo documentos e deseja verificar qual a melhor forma de escrevê-lo para se ter o maior grau de entendimento dos leitores pode utilizar a plataforma Avalia Simples para realizar avaliações sobre clareza e simplicidade. Ele cadastra um questionário com perguntas relacionadas à linguagem e estrutura do documento e associa os PDFs com as diferentes forem de escritos para serem avaliados. Em seguida, usuários respondem ao questionário, navegando entre diferentes questionários de modo contínuo, o que permite uma avaliação detalhada e completa. Ao final, o autor poderá ver as avaliações para identificar partes dos documentos que são bem compreendidas e outras que podem precisar de melhorias e qual documento a mais adequado para responder cada pergunta.
+
+### Cenário Positivo 2
+Um avaliador de documentos utiliza o Avalia Simples para revisar as respostas dos questionários. Ele acessa o sistema e visualiza as respostas associadas a um questionário específico, atribuindo notas para cada resposta. À medida que avalia, ele pode salvar as notas parciais para continuar o processo mais tarde. Quando concluir a avaliação de todas as respostas, o avaliador envia o questionário fechado para a etapa final, que reúne os resultados e gera gráficos de avaliação. Esses gráficos podem ser filtrados com base nas características de perfil dos usuários, auxiliando o avaliador a entender melhor os diferentes níveis de compreensão e os perfis que se destacaram.
+
+## Cenários Negativos
+### Cenário Negativo 1
+Um usuário que respondeu a um questionário e posteriormente deseja continuar ou refazer a avaliação encontra uma limitação, pois, ao retornar, precisa redefinir seu perfil de usuário para prosseguir com as respostas.
+
+### Cenário Negativo 2
+Pela ausência login, qualquer pessoa que saiba o caminho para avaliar respostas e ver os gráficos pode acessar as rotas. Outro problema que pode surgir é a dificuldade para cadastrar novas perguntas, já que o sistema foi focado na parte das respostas e avaliações em si, ainda não possui uma interface para o cadastro de perguntas e questionários, assim, usuários que não tenham conhecimento técnico sobre o banco de dados podem encontrar barreiras ao tentar usar a ferramenta nesse aspecto.
+
+# Conclusão
+Este relatório apresentou o sistema Avalia Simples, desenvolvido com o propósito de oferecer uma plataforma prática e intuitiva para a avaliação da linguagem e estrutura de documentos, onde os usuários podem responder perguntas relacionadas a diferentes documentos específicos e avaliadores podem atribuir notas a essas respostas, permitindo o monitoramento e a análise de resultados de maneira estruturada.
+
+Atualmente, o sistema já implementa funcionalidades essenciais para o cadastro e a resposta a questionários, assim como para a avaliação das respostas, o que permite uma análise efetiva da adequação dos conteúdos e das perguntas ao contexto do questionário. No entanto, a arquitetura modular e escalável do Avalia Simples abre espaço para melhorias e expansões futuras.
+
+Entre as ideias para evoluções futuras do sistema, estão a implementação de uma tela de login para controle de acesso, de modo que apenas usuários autenticados possam cadastrar, avaliar questionários e visualizar as avaliações. A criação de uma tela dedicada ao cadastro de novos questionários e funcionalidades avançadas de filtro, como o filtro por área de formação, são planejadas para melhorar a experiência do usuário. Além disso, a implementação da responsividade, garantindo que o sistema funcione bem em dispositivos móveis, adicionar paginação nas tabelas para facilitar a navegação por grandes volumes de dados e incluir uma pergunta sobre a confiança do usuário ao responder, visando uma avaliação mais completa.
+
+Estas melhorias pretendem tornar o Avalia Simples uma ferramenta ainda mais robusta, flexível e útil para atender às demandas de avaliação de conteúdos, proporcionando maior controle e visibilidade sobre as respostas e suas avaliações.
